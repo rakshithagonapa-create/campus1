@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CampusAssist - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>CampusAssist</h2>
+
+    <!-- LOGIN FORM -->
+    <form action="login.php" method="POST">
+        <input type="text" name="username" placeholder="Username" required>
+
+        <input type="password" name="password" placeholder="Password" required>
+
+        <select name="role" required>
+            <option value="student">Student</option>
+            <option value="admin">Admin</option>
+        </select>
+
+        <button type="submit">Login</button>
+    </form>
+
+    <!-- REGISTER LINK -->
+    <p style="margin-top:15px;">
+        New user? <a href="register.html">Register here</a>
+    </p>
+</div>
+
+</body>
+</html>
